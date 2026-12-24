@@ -2,6 +2,20 @@
 
 Kumpulan eksperimen Python untuk chatbot, pencarian web, dan alur pengenalan serta penerjemahan suara.
 
+## Arsitektur
+
+Eksperimen berdiri sendiri dan memakai pustaka sesuai fungsinya.
+
+```mermaid
+flowchart TD
+  T[Text input] --> N[NLTK experiment]
+  Q[Search query] --> S[Search chatbot]
+  S --> W[Web search and parsing]
+  V[Microphone] --> R[Speech recognition]
+  R --> M[Translation model]
+  M --> A[Audio output]
+```
+
 ## Struktur
 
 | File | Tujuan |
